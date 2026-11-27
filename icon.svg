@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none"><rect width="512" height="512" fill="#FFF9EF"/><g transform="translate(-16 -16) scale(3.4)" stroke="#A8C9A5" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Capture corners with a simple handled bag -->
+    <path d="M25 57V31Q25 25 31 25H57 M103 25H129Q135 25 135 31V57 M135 103V129Q135 135 129 135H103 M57 135H31Q25 135 25 129V103"/>
+    <path d="M55 66Q55 61 60 61H100Q105 61 105 66V105Q105 110 100 110H60Q55 110 55 105Z" fill="#F1E6D2"/>
+    <path d="M67 62V54Q67 43 80 43Q93 43 93 54V62"/>
+  </g></svg>
